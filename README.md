@@ -2,7 +2,7 @@
 
 Mini CRM para gestionar las solicitudes de presupuesto (*leads*) que llegan desde un formulario web público. Proyecto de **Desarrollo Web en Entorno Servidor (DWES)**, unidad 4, del CFGS de Desarrollo de Aplicaciones Web.
 
-> La interfaz está en valenciano/catalán, como en el resto del módulo.
+> La interfaz está en valenciano, como en el resto del módulo.
 
 ## Capturas
 
