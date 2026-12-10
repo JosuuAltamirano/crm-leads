@@ -1,0 +1,8 @@
+vendor/
+.env
+.env.*
+!.env.example
+.history/
+public/pujades/*
+!public/pujades/.gitkeep
+.DS_Store
